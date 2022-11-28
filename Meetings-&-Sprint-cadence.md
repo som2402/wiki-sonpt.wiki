@@ -1,8 +1,9 @@
 <html>
 <body>
-<!--StartFragment--><h2 data-pm-slice="0 0 []">5 SỰ KIỆN CHÍNH THỨC CỦA TEAM AGILE</h2><p></p><ol class="ak-ol"><li><p><strong>Story Clarification</strong></p></li><li><p><strong>Sprint Grooming</strong></p></li><li><p><strong>Daily Meeting</strong></p></li><li><p><strong>Sprint Planning</strong></p></li><li><p><strong>Sprint Demo, Retrospective</strong></p></li></ol><ul class="ak-ul"><li><p>Mọi sự kiện đều được đưa lên lịch bao gồm tối thiểu: Planning/Grooming/Review/Retro/Daily</p></li><li><p>Mọi sự kiện đều được thống báo với toàn bộ thành viên và các bên liên quan</p></li><li><p>Ghi chép lại các vấn để trong buổi họp</p></li></ul><p></p><hr><div data-node-type="mediaSingle" data-layout="center" data-width=""><div data-id="598f5e19-d641-44c3-8b45-ec8f594e61f9" data-node-type="media" data-type="file" data-collection="contentId-35422410" data-width="1280" data-height="849" data-alt="" title="Attachment" style="display: inline-block; border-radius: 3px; background: #EBECF0; box-shadow: 0 1px 1px rgba(9, 30, 66, 0.2), 0 0 1px 0 rgba(9, 30, 66, 0.24);" data-file-name="image-20220921-074948.png" data-file-size="737581" data-file-mime-type="image/png" data-context-id="35422410"></div></div>
+<!--StartFragment--><h2 data-pm-slice="0 0 []">5 SỰ KIỆN CHÍNH THỨC CỦA TEAM AGILE</h2><p></p><ol class="ak-ol"><li><p><strong>Story Clarification</strong></p></li><li><p><strong>Sprint Grooming</strong></p></li><li><p><strong>Daily Meeting</strong></p></li><li><p><strong>Sprint Planning</strong></p></li><li><p><strong>Sprint Demo, Retrospective</strong></p></li></ol><ul class="ak-ul"><li><p>Mọi sự kiện đều được đưa lên lịch bao gồm tối thiểu: Planning/Grooming/Review/Retro/Daily</p></li><li><p>Mọi sự kiện đều được thống báo với toàn bộ thành viên và các bên liên quan</p></li><li><p>Ghi chép lại các vấn để trong buổi họp</p></li></ul><p></p><hr>
 
-  |   |   |   | Thứ 6:Planning → Start Sprint N (Dev,BA,Test)9h30 -> 11h30
+
+``  |   |   |   | Thứ 6:Planning → Start Sprint N (Dev,BA,Test)9h30 -> 11h30
 -- | -- | -- | -- | --
 Thứ 3:Daily Story Clearfication Sprint N+1 (PO,TL,BA)10h - 12h
 Thứ 4:Daily | Thứ 5:DailyRetro + Demo (All)14h00 -> 17h00 |  
